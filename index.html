@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Grupo VIP Moradasol – Imóveis para venda e aluguel no seu WhatsApp</title>
+<title>Grupo VIP Moradasol – Apartamentos em Boa Viagem no seu WhatsApp</title>
 <meta name="description" content="Entre no Grupo VIP da Moradasol no WhatsApp e receba oportunidades de venda e aluguel em primeira mão.">
 <meta property="og:title" content="Grupo VIP Moradasol">
 <meta property="og:description" content="Oportunidades de venda e aluguel em primeira mão, no seu WhatsApp.">
@@ -87,6 +87,39 @@ footer a{color:#fff;text-decoration:none;font-weight:500}
   .btn-top{display:none}
   .tile{padding:24px}
 }
+.offer{display:flex;flex-wrap:wrap;gap:10px;order:1}
+.hero-text .lead{order:2}
+.hero-text .cta-row{order:3}
+.offer span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;font-size:.95rem;color:#fff}
+.offer b{color:#F28C00;font-weight:700;margin-right:4px}
+.props{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.prop{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 28px rgba(25,61,115,.10);display:flex;flex-direction:column}
+.ph{position:relative;aspect-ratio:4/3;background:#E6ECF5}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.noimg img{display:none}
+.ph .tag{position:absolute;left:14px;top:14px}
+.pb{padding:18px 20px 22px;display:flex;flex-direction:column;gap:4px}
+.loc{font-size:.8rem;font-weight:600;letter-spacing:.08em;color:#6E6E6E;text-transform:uppercase}
+.prop h3{margin:2px 0 0;font-size:1.15rem;font-weight:700}
+.spec{font-size:.92rem;color:#4F5662}
+.price{margin-top:8px;font-size:1.5rem;font-weight:800;color:#193D73}
+.price small{font-size:.8rem;font-weight:500;color:#6E6E6E;margin-left:4px}
+.note{margin:0;text-align:center;font-size:.85rem;color:#6E6E6E}
+.props-sec{background:#F5F7FB}
+.props-sec .wrap{gap:36px!important}
+.proof{background:#F28C00;color:#fff}
+.proof .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 22px;padding-top:34px;padding-bottom:34px;text-align:left}
+.proof .pnum{font-weight:800;font-size:3rem;line-height:1}
+.proof .ptxt{font-size:1.15rem;max-width:30rem;line-height:1.4}
+@media (max-width:600px){
+  .offer{order:2;gap:8px}
+  .offer span{font-size:.85rem;padding:7px 12px}
+  .props{grid-template-columns:1fr;gap:16px}
+  .proof .wrap{flex-direction:column;text-align:center}
+  .proof .pnum{font-size:2.6rem}
+  .hero-text .lead{order:5}
+  .props-sec .btn{width:100%;justify-content:center}
+}
 .chips-m{display:none}
 .sticky{display:none}
 @media (max-width:600px){
@@ -123,15 +156,15 @@ footer a{color:#fff;text-decoration:none;font-weight:500}
   <div class="wrap">
     <div class="hero-text">
       <span class="pill">GRUPO VIP</span>
-      <h1>Os melhores imóveis chegam primeiro aqui.</h1>
-      <p class="lead">Entre no Grupo VIP da Moradasol no WhatsApp e receba oportunidades de <strong>venda</strong> e <strong>aluguel</strong> em primeira mão.</p>
+      <h1>Apartamentos em Boa Viagem direto no seu WhatsApp</h1>
+      <p class="lead">Entre no Grupo VIP da Moradasol e receba as novas oportunidades de <strong>venda</strong> e <strong>aluguel</strong> assim que entram na carteira.</p>
       <div class="cta-row">
         <a class="btn grupo" data-pos="hero" href="https://chat.whatsapp.com/HqMU48YYLg81fhMWTRC5dR">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
           Quero entrar no Grupo VIP</a>
         <span class="muted-light">Entrada gratuita pelo WhatsApp</span>
       </div>
-      <div class="chips-m"><span class="tag" style="background:#E20613">VENDA</span><span class="tag" style="background:#fff;color:#193D73">ALUGUEL</span></div>
+      <div class="offer"><span><b>Aluguel</b> 2 quartos por R$ 1.700/mês</span><span><b>Venda</b> 1 quarto por R$ 255 mil</span></div>
     </div>
     <div class="tiles">
       <div class="tile">
@@ -155,6 +188,65 @@ footer a{color:#fff;text-decoration:none;font-weight:500}
     </div>
   </div>
 </section>
+
+<section class="block props-sec">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">EXEMPLOS REAIS</span>
+      <h2>Imóveis como estes chegam no grupo</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="props">
+      <article class="prop">
+        <div class="ph"><img src="https://imgs.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2h6i-U2+woTqM9DdrOnkxuZ+peExe2jiHmt+JXY7onk3IbvQ8HG+qUV3bDRF0yOrvZ4YdUQCEB7abNEX0a0fKCyIEVrnxq7uFfySuRfcnBXjgorwVJfzlaiDb30+E9t8iyrG6vTiiOsZ5HXGQFjJM9HR9ox5F9MqBG8WVByqR9P9JGxojLdaOGnJp6-1X4WF1VkpMX6Fvrjnp7NJNkzDLkxPzdM9V9SAuEZwO2XXrc+rwMOpb+OFBGfhAjFhOskPMnwA8Aa3rxUxlaSWOsKvwH8l8CSxvj9LRaZNls-8L2A--qzb-72HKr5LGz0gZ9V9cSOKs4CfNiiCz4QB3VycmRe5h-mu--Is03lXTSV4lNLCl+azoBqpjs0YBIDrpZO+z31y9i2fACN.jpg" alt="Apartamento 2 quartos em Boa Viagem" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="tag" style="background:#193D73">ALUGUEL</span></div>
+        <div class="pb">
+          <div class="loc">Boa Viagem · Recife</div>
+          <h3>Apartamento 2 quartos</h3>
+          <div class="spec">100 m² · 1 vaga · perto da praia</div>
+          <div class="price">R$ 1.700<small>/mês + condomínio e IPTU</small></div>
+        </div>
+      </article>
+      <article class="prop">
+        <div class="ph"><img src="https://imgs.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0xG-+V3xx4EiuojWpXgkBSaxrmQvPe8hRuOpY3QuoLbkM79APn80aJ60ZfiAAbwr4RDQMd8IVFrOulVQAPAcYu6EWF1oxqAoEH3doFMWHZehCAtnxsKnweIBbGW12kggxn7U87Ahj+xa4XhCmcDDrMNAdIz7EIJ8RC9W00itwoX9Iel+SDLfKW1MI36x3QLBxR2stC7GOK3yNuDK51gFKdmYG8c91dcGrQclqPFRfll8BNQ5KHDBh7C3xvDifcgdcv2D8Abw-4dxU3cTOMXu13igtHYw-ToOg-bYhFm6r2X+ve0I-n6GvrxIDz-2MEHrpzeeckCc4+iVD8XVnAvdWcQ7kKi9-bGskPtYymV+G0LFUecwtwmsXZrYFhOrsNW9WztmdauJUDSB43I3w==.jpg" alt="Apartamento 2 quartos (1 suíte) em Boa Viagem" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="tag" style="background:#193D73">ALUGUEL</span></div>
+        <div class="pb">
+          <div class="loc">Boa Viagem · Recife</div>
+          <h3>Apartamento 2 quartos (1 suíte)</h3>
+          <div class="spec">52 m² · semi-mobiliado · com varanda</div>
+          <div class="price">R$ 3.000<small>/mês + condomínio e IPTU</small></div>
+        </div>
+      </article>
+      <article class="prop">
+        <div class="ph"><img src="https://imgs.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxZrwfJXozMgyfFBAoe6vDG82YKy-Pa-9GqHpc3YlOr81cXufcD1+qMA-6PfDgO3n-dJR9cKGHBLS8VVeBKyc5ffG1pjvSCxpRWcd5lgT25x5BgvkRh9ymOhDMSI71gz+j+pKfXEug2cY-7sEWVfNLMNAdIz7EIJ8RC9W0J8p1UF7J20oS7TPbS-LZ291WIYRAZ8qcLmGLvmkZvNasF9Cr4hdjkZ7xBKGqsFwOmUF6I+4wQE+qDWAxyGlArDjONrccXyQIwKg-RSzl6AQvYb9VnqgtGF2fTuNFKDO1E48KeY8PDiPPr2G6H5cDCths8Ar8vdK5MCd46gVTMQUXMldn8e5AL1vvrar07WbDWM9RwVFFbfwI44uSdleApSqsNA9XDqmcC6ek0=.jpg" alt="Apartamento 1 quarto em Boa Viagem" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="tag" style="background:#E20613">VENDA</span></div>
+        <div class="pb">
+          <div class="loc">Boa Viagem · Recife</div>
+          <h3>Apartamento 1 quarto</h3>
+          <div class="spec">28 m² · 7º andar · 1 vaga</div>
+          <div class="price">R$ 255.000<small></small></div>
+        </div>
+      </article>
+      <article class="prop">
+        <div class="ph"><img src="https://imgs.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxY3y-Nv2TkCso9EQpKcsw3f8Zysw-XcvE+6ys3Lse-e5ejQDf+DzJED06H9PFuOmL5fY8YtLGB9IvRUHiXgWt6HLVdhjRqhuEuWa7AaGU12wSw1uQ1z+EuXeLWz73IR6iL6EePpmhOcdavUJ1IACrMNAdIz7EIJ8RC9W0J8p1UF7J20oS7TPbS-LZ291WIYRAZ8qcLmGLvmkZvNasF9Cr4hdjkZ7xBKGqsFwOmUF6I+4wQE+qDWAxyGlArDjONrccXyQIwKg-RSzl6AQvYb9VnqgtGF2fTuNFKDO1E48KeY8PDiPPr2G6H5cDCths8Ar8vdK5MCd46gVTMQUXMldn8e5AL1vvrar07WbDWM9RwVFFbfwI44uSdleApSqsNA9XDqmcC6ek0=.jpg" alt="Apartamento 2 quartos (1 suíte) em Boa Viagem" loading="lazy" onerror="this.parentNode.classList.add('noimg')"><span class="tag" style="background:#E20613">VENDA</span></div>
+        <div class="pb">
+          <div class="loc">Boa Viagem · Recife</div>
+          <h3>Apartamento 2 quartos (1 suíte)</h3>
+          <div class="spec">86 m² · 2 vagas</div>
+          <div class="price">R$ 410.000<small></small></div>
+        </div>
+      </article>
+    </div>
+    <p class="note">Imóveis da carteira Moradasol em dezembro/2026. Valores e disponibilidade sujeitos a alteração.</p>
+    <div style="display:flex;justify-content:center"><a class="btn grupo" data-pos="imoveis" href="https://chat.whatsapp.com/HqMU48YYLg81fhMWTRC5dR">Quero receber imóveis assim</a></div>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="wrap">
+    <div class="pnum">+300</div>
+    <div class="ptxt"><strong>imóveis à venda e para alugar</strong> na carteira da Moradasol, em Boa Viagem e região</div>
+  </div>
+</section>
+
+<!-- ESPAÇO PARA DEPOIMENTOS (prova social) — aguardando material autorizado -->
 
 <section class="block">
   <div class="wrap">
